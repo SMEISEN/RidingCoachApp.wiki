@@ -39,4 +39,4 @@ Upgrade to latest migration<br>
 
 Upgrade to specific migration<br>
 `flask db upgrade --directory=/app/backend/migrations/ <revision>`<br>
-`e.g. <revision> = f332352598ee`
+e.g. `<revision> = f332352598ee`
